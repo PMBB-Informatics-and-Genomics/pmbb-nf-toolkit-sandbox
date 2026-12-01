@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.0](https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-sandbox/compare/v0.2.0...v0.3.0) (2026-12-01)
+
+
+### Features
+
+* note that this repo is a throwaway sandbox ([#2](https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-sandbox/issues/2)) ([f1d9ff3](https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-sandbox/commit/f1d9ff3a20bf529bb84c61639bb6f03dcb8a9a21))
+
 ## [0.2.0](https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-sandbox/compare/pmbb-nf-toolkit-sandbox-v0.1.0...pmbb-nf-toolkit-sandbox-v0.2.0) (2026-12-01)
 
 
