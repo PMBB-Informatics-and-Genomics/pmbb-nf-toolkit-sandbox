@@ -1,0 +1,8 @@
+display_name: sandbox
+category: association   # phenotyping | association | meta-analysis | prs | annotation | heritability | post-gwas
+description: One line, user-facing.
+image: pennbiobank/sandbox
+platforms_tested: [local-docker]
+io_standard: v0
+doi: null
+zenodo_concept_id: null
