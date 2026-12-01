@@ -6,7 +6,7 @@ nextflow_pipeline {
         when { params { outdir = "$outputDir" } }
         then {
             assert workflow.success
-            assert path("$outputDir/hello.txt").text == "hello test\n"
+            assert path("$outputDir/hello.txt").text == "hello BROKEN\n"
         }
     }
 }
