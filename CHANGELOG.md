@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.0](https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-sandbox/compare/v0.3.0...v1.0.0) (2026-12-02)
+
+
+### Miscellaneous Chores
+
+* release 1.0.0 ([f0d3ebb](https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-sandbox/commit/f0d3ebbbdfa492c753f5b4ec0c2eff863337132a))
+
 ## [0.3.0](https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-sandbox/compare/v0.2.0...v0.3.0) (2026-12-01)
 
 
