@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.0](https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-sandbox/compare/v1.0.0...v2.0.0) (2026-12-02)
+
+
+### Miscellaneous Chores
+
+* record Zenodo concept id; release 2.0.0 ([6d001a7](https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-sandbox/commit/6d001a71b1db9a13fe0f5ca1cabc0b6a0aaa69a1))
+
 ## [1.0.0](https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-sandbox/compare/v0.3.0...v1.0.0) (2026-12-02)
 
 
